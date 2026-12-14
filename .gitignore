@@ -13,3 +13,8 @@
    
 # Machine-specific agent configuration
 /pi/.pi/agent/agents/coder.md
+
+# System-managed Omarchy symlinks
+/pi/.pi/agent/extensions/omarchy
+/pi/.pi/agent/skills/omarchy
+/pi/.pi/agent/skills/omarchy-*

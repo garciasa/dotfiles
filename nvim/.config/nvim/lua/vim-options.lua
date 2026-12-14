@@ -31,6 +31,9 @@ vim.keymap.set("v", "<s-j>", ":m '>+1<CR>gv=gv")
 vim.keymap.set("n", "<s-k>", "5k", {noremap = true})
 vim.keymap.set("n", "<s-j>", "5j", {noremap = true})
 
+if vim.fn.has("linux") == 1 then
+  require("config.remote_clipboard").setup()
+end
 vim.opt.clipboard:append("unnamedplus")
 
 -- Toggle Terminal 
